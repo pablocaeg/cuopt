@@ -26,7 +26,7 @@ This section lists HTTP behavior the proxy does not carry forward from the legac
 * A JSON list of LP problems (batch LP) returns 501.
 * ``DELETE /cuopt/request/*`` returns 501.
 * On ``DELETE /cuopt/request``, the query flags ``running``, ``queued``, and ``cached`` return 501.
-* ``initialId`` is a completed routing solution from an earlier request. An uploaded solution cannot be passed as ``initialId``. ``initialId`` on an LP or MILP request returns 501.
+* ``initialId`` is a completed routing solution from an earlier request. An uploaded solution cannot be passed as ``initialId``. ``initialId`` on an LP or MIP request returns 501.
 * ``DELETE /cuopt/log/{id}`` is a no-op. The call returns 200 when the log can be fetched and leaves the file in place. ``cuopt_grpc_server`` removes that file when the job is deleted.
 
 .. toctree::

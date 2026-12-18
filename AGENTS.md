@@ -1,6 +1,6 @@
 # AGENTS.md — cuOpt AI Agent Entry Point
 
-NVIDIA cuOpt solves LP, MILP, QP (beta) and vehicle routing on the GPU.
+NVIDIA cuOpt solves LP, MIP, QP (beta) and vehicle routing on the GPU.
 
 **Start with the documentation.** It is the current, authoritative reference for installation,
 system requirements, solver settings, and every interface:
@@ -29,7 +29,7 @@ solver settings, or understanding termination statuses, read the user guide:
 - [Python API](https://docs.nvidia.com/cuopt/user-guide/latest/cuopt-python/)
 - [REST server](https://docs.nvidia.com/cuopt/user-guide/latest/cuopt-server/)
 - [LP / QP settings](https://docs.nvidia.com/cuopt/user-guide/latest/convex-settings.html)
-- [MILP settings](https://docs.nvidia.com/cuopt/user-guide/latest/mip-settings.html)
+- [MIP settings](https://docs.nvidia.com/cuopt/user-guide/latest/mip-settings.html)
 - [FAQ](https://docs.nvidia.com/cuopt/user-guide/latest/faq.html)
 
 If the documentation is missing something or is wrong, the fix belongs in the docs — please

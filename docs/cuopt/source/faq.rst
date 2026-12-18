@@ -475,8 +475,8 @@ Mixed Integer Programming FAQs
     - On a H100 SXM with 80GB memory, this is the biggest dataset that was tested:
         - 27 million non-zeros coefficients on a problem from MIPLIB2017.
 
-Common Pitfalls (LP, MILP, and QP)
---------------------------------------
+Common Pitfalls (LP, MIP, and QP)
+-------------------------------------
 
 Behaviours that fail quietly: a confident, feasible-looking result, or a status that reads as a solver problem rather than a usage error.
 
