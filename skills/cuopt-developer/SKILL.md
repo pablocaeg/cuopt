@@ -150,7 +150,7 @@ cuopt/
 
 ## Supported APIs
 
-| API Type | LP | MILP | QP | Routing |
+| API Type | LP | MIP | QP | Routing |
 |----------|:--:|:----:|:--:|:-------:|
 | C API    | ✓  | ✓    | ✓  | ✗       |
 | C++ API  | (internal) | (internal) | (internal) | (internal) |

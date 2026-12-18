@@ -9,7 +9,7 @@ NVIDIA <br>
 ### License/Terms of Use: <br>
 Apache 2.0 <br>
 ## Use Case: <br>
-Developers, analysts, and optimization engineers use this skill when an LP, MILP, QP, or routing problem has two or more competing objectives with no agreed weighting, to build a payoff table, sweep weighted-sum or ε-constraint scalarizations with cuOpt, fill frontier gaps, and report tradeoffs, exchange rates, and knee points so the user can choose a solution. <br>
+Developers, analysts, and optimization engineers use this skill when an LP, MIP, QP, or routing problem has two or more competing objectives with no agreed weighting, to build a payoff table, sweep weighted-sum or ε-constraint scalarizations with cuOpt, fill frontier gaps, and report tradeoffs, exchange rates, and knee points so the user can choose a solution. <br>
 
 ### Deployment Geography for Use: <br>
 Global <br>

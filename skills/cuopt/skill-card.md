@@ -1,5 +1,5 @@
 ## Description: <br>
-Entry point for writing or debugging code that calls cuOpt for routing, LP, MILP and QP through Python, C, Java, the CLI, or REST and gRPC servers, with guidance on settings, API details and gotchas. <br>
+Entry point for writing or debugging code that calls cuOpt for routing, LP, MIP and QP through Python, C, Java, the CLI, or REST and gRPC servers, with guidance on settings, API details and gotchas. <br>
 
 This skill is ready for commercial/non-commercial use. <br>
 

@@ -55,6 +55,9 @@ Before the line-by-line rules, look at the PR as a whole.
   | MIP | MILP |
   | `mathematical_optimization` | `linear_programming` |
 
+  The choices apply to new names and to prose. Existing file names, public identifiers and
+  quoted external terms keep their current spelling until they can change without breaking users.
+
 - **Spell names out and make them accurate.** No cryptic abbreviations in identifiers,
   and a name must describe what the thing is.
 - **Be consistent within an API.** Pick one casing and one word per concept (for example
